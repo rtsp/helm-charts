@@ -88,6 +88,18 @@ entries:
     version: 1.0.0
   mongosh:
   - apiVersion: v2
+    appVersion: 2.14.4
+    created: "2026-12-12T08:03:33.227740259Z"
+    description: A Helm chart for docker-mongosh
+    digest: 60eeb366dd941acc59d4b3334c299dec9cdf2832e13e6df938a6007d72b620a5
+    maintainers:
+    - name: rtsp
+    name: mongosh
+    type: application
+    urls:
+    - https://github.com/rtsp/helm-charts/releases/download/mongosh-2.14.4/mongosh-2.14.4.tgz
+    version: 2.14.4
+  - apiVersion: v2
     appVersion: 2.14.3
     created: "2026-12-01T03:30:23.228053537Z"
     description: A Helm chart for docker-mongosh
@@ -2081,4 +2093,4 @@ entries:
     urls:
     - https://github.com/rtsp/helm-charts/releases/download/rtsp-1.0.4/rtsp-1.0.4.tgz
     version: 1.0.4
-generated: "2026-12-01T03:30:23.228758752Z"
+generated: "2026-12-12T08:03:33.227987278Z"
